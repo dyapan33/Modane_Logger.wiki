@@ -1,7 +1,7 @@
 # Welcome to the Modane_Logger wiki!
 ## Getting Started
 ### Init
-This is how to initialise the logger!
+This is how to initialise the logger! By the way there is no need to build this project :)
 ***
 `Logging::Logger MyLogger;`
 ***
