@@ -13,6 +13,9 @@ For your information on the Init function, the first 'true' is for whether you w
 ***
 `MyLogger.ClearLogFile("Log.txt");`
 ***
-Only include this into your code if you have saving enabled MyLogger.Save("Log.txt"); // Only include this into your code if you have saving enabled.
+Only include this into your code if you have saving enabled.
+***
+MyLogger.Save("Log.txt");
+Only include this into your code if you have saving enabled.
 ***
 Now you can use any function you want from this library!
