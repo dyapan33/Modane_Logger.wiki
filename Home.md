@@ -3,19 +3,15 @@
 ### Init
 This is how to initialise the logger! By the way make sure you have built this project before initialising.
 ***
-`Logging::Logger MyLogger;`
-***
-This line of code is required.
-***
-`MyLogger.Init(true, true, true);`
+`Logging::Logger::GetInstance().Init(true, true, true);`
 ***
 For your information on the Init function, the first 'true' is for whether you want Debug logging level to be supported, the second 'true' is for whether you want Trace logging level to be supported, and the final 'true' is for whether you want to have saving the log enabled.
 ***
-`MyLogger.ClearLogFile("Log.txt");`
+`Logging::Logger::GetInstance().ClearLogFile("Log.txt");`
 ***
 Only include this into your code if you have saving enabled.
 ***
-`MyLogger.Save("Log.txt");`
+`Logging::Logger::GetInstance().Save("Log.txt");`
 ***
 Only include this into your code if you have saving enabled.
 ***
