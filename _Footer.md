@@ -1,1 +1,1 @@
-Modane Logger by Dyaus Pandey
+Modane Logger 
